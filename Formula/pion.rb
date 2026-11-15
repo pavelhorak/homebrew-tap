@@ -1,8 +1,8 @@
 class Pion < Formula
   desc "Memory engine for AI inference, wire-compatible with Redis"
   homepage "https://pion.pavelhorak.com/"
-  url "https://github.com/pavelhorak/pion/releases/download/v1.1.1/pion-1.1.1-macos-arm64.tar.gz"
-  sha256 "3d75fa129454fc900ed9c4486ec7d838a4bec103feb8d0a8db2429764ba80588"
+  url "https://github.com/pavelhorak/pion/releases/download/v1.1.2/pion-1.1.2-macos-arm64.tar.gz"
+  sha256 "d26d1dee4f4a94946c43254517c3f1811e43550ecfde800ca917e2fe3066d876"
   # Pion is Apache-2.0. The bundled libpion_vector (the tuned vector kernels) is
   # under its own binary licence: LICENSE-pion-vector in the tarball.
   license all_of: ["Apache-2.0", :cannot_represent]
